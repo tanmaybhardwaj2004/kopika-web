@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KOPI-KA - Checkout</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar-logo">
+        <span class="logo-main">KOPI-KA</span>
+        <span class="logo-sub">一日の始まりに</span>
+      </div>
+
+      <nav class="navbar-links">
+        <a href="index.html">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Our Story</a>
+        <a href="#">Locations</a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <div class="navbar-icons">
+        <a href="#"
+          ><img src="images/user.png" alt="Profile" class="icon-profile"
+        /></a>
+        <a href="cart.html"
+          ><img src="images/bag.png" alt="Cart" class="icon-cart"
+        /></a>
+      </div>
+    </header>
+
+    <div class="checkout-page">
+      <div class="checkout-title">
+        <h1>Checkout</h1>
+        <div class="title-divider">
+          <span class="divider-line"></span>
+          <span class="divider-dot"></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="checkout-section">
+      <h3 class="section-heading">Order Summary</h3>
+
+      <div class="checkout-order-item">
+        <div class="checkout-item-img"></div>
+        <div class="checkout-item-info">
+          <p class="checkout-item-name">Kopi-ka Latte</p>
+          <p class="checkout-item-options">
+            Normal ice · Half sugar · Fresh milk · 250ml
+          </p>
+        </div>
+        <p class="checkout-item-price">Rp 30.000</p>
+      </div>
+
+      <div class="summary-divider"></div>
+
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span>Rp 30.000</span>
+      </div>
+
+      <div class="summary-row">
+        <span>Delivery</span>
+        <span>Rp 10.000</span>
+      </div>
+
+      <div class="summary-row">
+        <span>Tax (11%)</span>
+        <span>Rp 3.300</span>
+      </div>
+
+      <div class="summary-divider"></div>
+
+      <div class="summary-row summary-total">
+        <span>Total</span>
+        <span>Rp 43.300</span>
+      </div>
+    </div>
+
+    <div class="checkout-section">
+      <h3 class="section-heading">Delivery Details</h3>
+
+      <div class="option-buttons">
+        <button class="option-btn active">Takeaway</button>
+        <button class="option-btn">Delivery</button>
+      </div>
+
+      <div class="checkout-address">
+        <div class="address-card active">
+          <p class="address-label">Saved Address</p>
+          <p class="address-text">Jl. Sudirman No. 12, Jakarta</p>
+        </div>
+
+        <div class="address-card">
+          <p class="address-label">+ Add New Address</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="checkout-section">
+      <h3 class="section-heading">Payment Method</h3>
+
+      <div class="payment-options">
+        <div class="payment-card active">
+          <div class="payment-icon">
+            <img src="images/qr-icon.png" alt="QRIS" width="24" height="24" />
+          </div>
+          <div class="payment-info">
+            <p class="payment-name">QRIS</p>
+            <p class="payment-desc">Scan and pay instantly</p>
+          </div>
+        </div>
+
+        <div class="payment-card">
+          <div class="payment-icon">
+            <img
+              src="images/bank-icon.png"
+              alt="Bank Transfer"
+              width="24"
+              height="24"
+            />
+          </div>
+          <div class="payment-info">
+            <p class="payment-name">Bank Transfer</p>
+            <p class="payment-desc">Virtual account number</p>
+          </div>
+        </div>
+
+        <div class="payment-card">
+          <div class="payment-icon">
+            <img
+              src="images/cash-icon.png"
+              alt="Cash on Delivery"
+              width="24"
+              height="24"
+            />
+          </div>
+          <div class="payment-info">
+            <p class="payment-name">Cash on Delivery</p>
+            <p class="payment-desc">Pay when you receive</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#" class="btn-place-order">Place Order</a>
+  </body>
+</html>
