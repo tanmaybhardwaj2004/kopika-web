@@ -5,3 +5,7 @@ async function apiGet(path) {
     }
     return response.json();
 }
+
+function formatPrice(price) {
+    return "Rp " + new Intl.NumberFormat("id-ID").format(price);
+}

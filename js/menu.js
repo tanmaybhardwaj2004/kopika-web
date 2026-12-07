@@ -1,7 +1,3 @@
-function formatPrice(price) {
-    return "Rp " + new Intl.NumberFormat("id-ID").format(price);
-}
-
 function makeText(tag, className, text) {
     const element = document.createElement(tag);
     element.className = className;
