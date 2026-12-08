@@ -32,6 +32,10 @@ function renderMenu(products) {
     const grid = document.getElementById("menu-grid");
     grid.replaceChildren();
     for (const product of products) {
+        const link = document.createElement("a");
+        link.className = "product-link";
+        link.href = "item.html?id=" + product.id;
+
         const card = document.createElement("div");
         card.className = "product-card";
 
@@ -39,7 +43,8 @@ function renderMenu(products) {
         img.className = "product-img-placeholder";
 
         card.append(img, makeText("p", "product-name", product.name));
-        grid.append(card);
+        link.append(card);
+        grid.append(link);
     }
 }
 
